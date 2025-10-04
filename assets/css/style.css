@@ -1,0 +1,25 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar .nav-link:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 60px 0;
+}
+
+#home {
+    background: linear-gradient(rgba(220, 53, 69, 0.8), rgba(220, 53, 69, 0.8)), url('assets/hero-bg.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
